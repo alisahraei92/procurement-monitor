@@ -1,22 +1,18 @@
-# Daily RFP Report — 2026-12-01
+# Daily RFP Report — 2026-12-02
 
 # New — posted in the last day (0)
 
 _Nothing posted in the last day._
 
-# Posted in the last week (7)
+# Posted in the last week (5)
 
-## NYCHA (2)
+## NYCHA (1)
 - [NOTICE OF RATIFICATION OF A MINOR RULES VIOLATION](https://a856-cityrecord.nyc.gov/RequestDetail/20261118024) (Posted: 2026-11-25)
-- [SMD_Services_IDIQ Contract for Mold Remediation at Various NYCHA Developments, Citywide](https://a856-cityrecord.nyc.gov/RequestDetail/20261113002) (Posted: 2026-11-24, seen on: NYC City Record Online + NYC Current Solicitations)
 
 ## NYC DDC (3)
 - [LL63/DOT/EXTENSION](https://a856-cityrecord.nyc.gov/RequestDetail/20261119024) (Posted: 2026-11-27)
 - [Park Avenue Pedestrian Safety Improvements](https://a856-cityrecord.nyc.gov/RequestDetail/20261120007) (Posted: 2026-11-27)
 - [LL63/DDC/EXT](https://a856-cityrecord.nyc.gov/RequestDetail/20261118029) (Posted: 2026-11-25)
-
-## DASNY (1)
-- [CUNY Bernard M. Baruch College 17 Lexington Ave Field Bldg. CM Services](https://www.dasny.org/opportunities/rfps-bids/2026/cuny-bernard-m-baruch-college-17-lexington-ave-field-bldg-cm-services) (Posted: 11/24/2026, Due: 12/28/2026 - 3:00 PM)
 
 ## NYC H+H (1)
 - [7TH FLOOR ROOF REPLACEMENT HARLEM HOSPITAL - MLK Pavilion, New York, NY](https://a856-cityrecord.nyc.gov/RequestDetail/20261119004) (Posted: 2026-11-27, seen on: NYC City Record Online + NYC Current Solicitations)
@@ -46,11 +42,11 @@ _None found._
 - [HWXPRATT - RECONSTRUCTION OF PRATT AVENUE RETAINING WALL, THE BRONX](https://a856-cityrecord.nyc.gov/RequestDetail/20261116019) (Posted: 2026-11-20, seen on: NYC City Record Online + NYC Current Solicitations)
 - [85027P0001-PW348-91,-94_RC for CM/Design/Build for Petroleum Storage Tank Sumps, Citywide](https://a856-cityrecord.nyc.gov/RequestDetail/20261009021) (Posted: 2026-10-19, seen on: NYC City Record Online + NYC Current Solicitations)
 - [SE-885 - Trunk Sewer & Outfall at Bergen Basin for the 150th Street Trunk Sewer which shares an Outfall with the Guy R Brewer Trunk sewer](https://a856-cityrecord.nyc.gov/RequestDetail/20260729023) (Posted: 2026-08-05, seen on: NYC City Record Online + NYC Current Solicitations)
-- [Emergency Water Main Work](https://a856-cityrecord.nyc.gov/RequestDetail/20260420040) (Posted: 2026-04-27, seen on: NYC City Record Online + NYC Current Solicitations)
-- [MWBE General Construction - Small Projects](https://a856-cityrecord.nyc.gov/RequestDetail/20260420031) (Posted: 2026-04-27, seen on: NYC City Record Online + NYC Current Solicitations)
-- [Installation of Styrene-Butadiene-Styrene (SBS) Modified Bitumen Roofing System](https://a856-cityrecord.nyc.gov/RequestDetail/20260420038) (Posted: 2026-04-27, seen on: NYC City Record Online + NYC Current Solicitations)
-- [Reconstruction and Restoration of Landmarked and Landmark-Quality Buildings](https://a856-cityrecord.nyc.gov/RequestDetail/20260420035) (Posted: 2026-04-27, seen on: NYC City Record Online + NYC Current Solicitations)
-- [INSTALLATION OF COLD FLUID APPLIED REINFORCED MEMBRANE ROOFING SYSTEM](https://a856-cityrecord.nyc.gov/RequestDetail/20260420036) (Posted: 2026-04-27, seen on: NYC City Record Online + NYC Current Solicitations)
+- [General Construction Large Projects](https://a0333-passportpublic.nyc.gov/rfx.html) (Posted: 2026-04-27, Due: 2040-12-31)
+- [Emergency Water Main Work](https://a0333-passportpublic.nyc.gov/rfx.html) (Posted: 2026-04-27, Due: 2040-12-31)
+- [Reconstruction and Restoration of Landmarked and Landmark-Quality Buildings](https://a0333-passportpublic.nyc.gov/rfx.html) (Posted: 2026-04-27, Due: 2040-12-31)
+- [INSTALLATION OF COLD FLUID APPLIED REINFORCED MEMBRANE ROOFING SYSTEM](https://a0333-passportpublic.nyc.gov/rfx.html) (Posted: 2026-04-27, Due: 2040-12-31)
+- [Installation of Styrene-Butadiene-Styrene (SBS) Modified Bitumen Roofing System](https://a0333-passportpublic.nyc.gov/rfx.html) (Posted: 2026-04-27, Due: 2040-12-31)
 
 ## BPCA (0 open)
 _None found._
@@ -63,18 +59,18 @@ _None found._
 - [CUNY John Jay College Haaren Hall Athletic Facility Restoration and HAZMAT Abatement](https://www.dasny.org/opportunities/rfps-bids/2026/cuny-john-jay-college-haaren-hall-athletic-facility-restoration-and-0) (Posted: 11/23/2026, Due: 12/14/2026 - 2:00 PM)
 - [OMH Queens Children’s Psychiatric Center Building 56 Roll-Down Door](https://www.dasny.org/opportunities/rfps-bids/2026/omh-queens-childrens-psychiatric-center-building-56-roll-down-door) (Posted: 11/23/2026, Due: 01/05/2027 - 2:00 PM)
 - [OPWDD Broome DDSO Waverly IRA Deck Replacement and Site Improvements and Asbestos and Hazardous Materials Abatement](https://www.dasny.org/opportunities/rfps-bids/2026/opwdd-broome-ddso-waverly-ira-deck-replacement-and-site-improvements) (Posted: 11/20/2026, Due: 01/06/2027 - 2:00 PM)
-- [CUNY Medgar Evers College Bedford Avenue Building 3-Season Pavilion (Minority and Women-Owned Business Concerns Only) (Set Aside)](https://www.dasny.org/opportunities/rfps-bids/2026/cuny-medgar-evers-college-bedford-avenue-building-3-season-pavilion) (Posted: 11/18/2026, Due: 01/06/2027 - 2:00 PM)
 - [CUNY Hostos Community College East Academic Complex Parking Lot Retaining Wall and Hazardous Abatement (Minority and Women-Owned Business Concerns Only) (Set Aside)](https://www.dasny.org/opportunities/rfps-bids/2026/cuny-hostos-community-college-east-academic-complex-parking-lot) (Posted: 11/18/2026, Due: 01/06/2027 - 2:00 PM)
+- [CUNY Medgar Evers College Bedford Avenue Building 3-Season Pavilion (Minority and Women-Owned Business Concerns Only) (Set Aside)](https://www.dasny.org/opportunities/rfps-bids/2026/cuny-medgar-evers-college-bedford-avenue-building-3-season-pavilion) (Posted: 11/18/2026, Due: 01/06/2027 - 2:00 PM)
 - [CUNY Lehman College Tunnel Expansion Joints and Courtyards Waterproofing](https://www.dasny.org/opportunities/rfps-bids/2026/cuny-lehman-college-tunnel-expansion-joints-and-courtyards) (Posted: 11/13/2026, Due: 12/04/2026 - 2:00 PM)
 - [CUNY College of Staten Island Buildings 1L, 1R, 6S, 2A LED Upgrade](https://www.dasny.org/opportunities/rfps-bids/2026/cuny-college-staten-island-buildings-1l-1r-6s-2a-led-upgrade) (Posted: 11/09/2026, Due: 12/17/2026 - 2:00 PM)
 - [OMH St. Lawrence Psychiatric Center – St. Lawrence Children’s & Youth Facility Safety Office, Card Access, and CCTV /VMS Systems](https://www.dasny.org/opportunities/rfps-bids/2026/omh-st-lawrence-psychiatric-center-st-lawrence-childrens-youth) (Posted: 11/06/2026, Due: 12/15/2026 - 2:00 PM)
 - [SUNY University at Buffalo – South Campus Electrical Upgrades – Clement Hall Including Asbestos Abatement and Hazardous Materials Abatement](https://www.dasny.org/opportunities/rfps-bids/2026/suny-university-buffalo-south-campus-electrical-upgrades-clement-hall) (Posted: 11/06/2026, Due: 12/16/2026 - 2:00 PM)
 - [OMH Brooklyn Children’s Psychiatric Center Replace Air Handling Units and Controls at Buildings 1 and 2](https://www.dasny.org/opportunities/rfps-bids/2026/omh-brooklyn-childrens-psychiatric-center-replace-air-handling-units) (Posted: 11/05/2026, Due: 12/03/2026 - 2:00 PM)
-- [CUNY Baruch College Field Building Renovation with Asbestos and HAZMAT Abatement](https://www.dasny.org/opportunities/rfps-bids/2026/cuny-baruch-college-field-building-renovation-asbestos-and-hazmat) (Posted: 11/03/2026, Due: 12/01/2026 - 2:00 PM)
 - [CUNY Medgar Evers College – AB1 Domestic Hot Water System Upgrade and Asbestos Abatement (Small Business Concerns and Minority Business Concerns only)](https://www.dasny.org/opportunities/rfps-bids/2026/cuny-medgar-evers-college-ab1-domestic-hot-water-system-upgrade-and-0) (Posted: 10/30/2026, Due: 12/16/2026 - 2:00 PM)
 - [SUNY University at Buffalo Clement Heat Exchanger Replacement Including Asbestos Abatement and Hazardous Materials Abatement](https://www.dasny.org/opportunities/rfps-bids/2026/suny-university-buffalo-clement-heat-exchanger-replacement-including) (Posted: 10/22/2026, Due: 12/03/2026 - 2:00 PM)
 - [SUNY Buffalo Governors Complex AHU Replacements and Asbestos and Lead Abatement](https://www.dasny.org/opportunities/rfps-bids/2026/suny-buffalo-governors-complex-ahu-replacements-and-asbestos-and-lead) (Posted: 10/22/2026, Due: 12/03/2026 - 2:00 PM)
 - [NYSLSPHL - Furnish and Deliver Class I Biological Safety Cabinets](https://www.dasny.org/opportunities/rfps-bids/2026/nyslsphl-furnish-and-deliver-class-i-biological-safety-cabinets) (Posted: 10/22/2026, Due: 12/15/2026 - 2:30 PM)
+- [REBID - York College - Furnish and Provide Training Services of Mobile Light Tower](https://www.dasny.org/opportunities/rfps-bids/2026/rebid-york-college-furnish-and-provide-training-services-mobile-light) (Posted: 10/16/2026, Due: 12/08/2026 - 2:30 PM)
 
 ## NYC H+H (9 open)
 - [7TH FLOOR ROOF REPLACEMENT HARLEM HOSPITAL - MLK Pavilion, New York, NY](https://a856-cityrecord.nyc.gov/RequestDetail/20261119004) (Posted: 2026-11-27, seen on: NYC City Record Online + NYC Current Solicitations)
@@ -87,20 +83,22 @@ _None found._
 - [Bid Extension: NYC H+H/Queens - Dialysis Space Construction](https://a856-cityrecord.nyc.gov/RequestDetail/20260917021) (Posted: 2026-09-24, seen on: NYC City Record Online + NYC Current Solicitations)
 - [Bid Extension: Loading Dock + Morgue at South Brooklyn Health, Brooklyn, NY](https://a856-cityrecord.nyc.gov/RequestDetail/20260825035) (Posted: 2026-09-02, seen on: NYC City Record Online + NYC Current Solicitations)
 
+## Fetch errors
+- ERROR fetching Current Solicitations for NYC SCA: 503 Server Error: Service Unavailable for url: https://data.cityofnewyork.us/resource/3khw-qi8f.json?%24limit=5000
+
 ## Diagnostics (for debugging — safe to ignore)
-- City Record [NYCHA]: 6000 rows fetched, 926 matched agency, 606 matched solicitation keywords, 12 passed date filter, 12 after id-dedup
+- City Record [NYCHA]: 5000 rows fetched, 58 matched agency, 41 matched solicitation keywords, 12 passed date filter, 12 after id-dedup
 - Current Solicitations [NYCHA]: 5000 rows fetched, 815 matched agency, 11 currently open/recent
-- PASSPort [NYCHA]: 0 table rows rendered, 0 matched agency
-- City Record [NYC SCA]: 7000 rows fetched, 1386 matched agency, 1246 matched solicitation keywords, 0 passed date filter, 0 after id-dedup
+- PASSPort [NYCHA]: 15 table rows rendered, 0 matched agency
+- City Record [NYC SCA]: 5000 rows fetched, 4 matched agency, 2 matched solicitation keywords, 0 passed date filter, 0 after id-dedup
 - City Record [NYC SCA] sample date fields: {"start_date": "2026-10-19T00:00:00.000", "end_date": "2026-10-19T00:00:00.000", "due_date": "2026-10-21T15:00:00.000"}
-- Current Solicitations [NYC SCA]: 5000 rows fetched, 316 matched agency, 0 currently open/recent
-- PASSPort [NYC SCA]: 0 table rows rendered, 0 matched agency
-- City Record [NYC DDC]: 7000 rows fetched, 1806 matched agency, 827 matched solicitation keywords, 15 passed date filter, 15 after id-dedup
+- PASSPort [NYC SCA]: 15 table rows rendered, 0 matched agency
+- City Record [NYC DDC]: 6000 rows fetched, 822 matched agency, 177 matched solicitation keywords, 7 passed date filter, 7 after id-dedup
 - Current Solicitations [NYC DDC]: 5000 rows fetched, 408 matched agency, 29 currently open/recent
-- PASSPort [NYC DDC]: 0 table rows rendered, 0 matched agency
-- City Record [NYC EDC]: 7238 rows fetched, 1473 matched agency, 898 matched solicitation keywords, 1 passed date filter, 1 after id-dedup
+- PASSPort [NYC DDC]: 15 table rows rendered, 0 matched agency
+- City Record [NYC EDC]: 6238 rows fetched, 1216 matched agency, 813 matched solicitation keywords, 1 passed date filter, 1 after id-dedup
 - Current Solicitations [NYC EDC]: 5000 rows fetched, 207 matched agency, 1 currently open/recent
-- PASSPort [NYC EDC]: 0 table rows rendered, 0 matched agency
-- City Record [NYC H+H]: 7593 rows fetched, 619 matched agency, 596 matched solicitation keywords, 10 passed date filter, 10 after id-dedup
+- PASSPort [NYC EDC]: 15 table rows rendered, 0 matched agency
+- City Record [NYC H+H]: 7000 rows fetched, 241 matched agency, 234 matched solicitation keywords, 10 passed date filter, 10 after id-dedup
 - Current Solicitations [NYC H+H]: 5000 rows fetched, 164 matched agency, 10 currently open/recent
-- PASSPort [NYC H+H]: 0 table rows rendered, 0 matched agency
+- PASSPort [NYC H+H]: 15 table rows rendered, 0 matched agency
