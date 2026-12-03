@@ -732,6 +732,29 @@
       "cuny",
       "field",
       "lexington"
+    ],
+    [
+      "abatement",
+      "albany",
+      "asbestos",
+      "hall",
+      "montauk",
+      "renovation",
+      "suny",
+      "university"
+    ],
+    [
+      "abatement",
+      "associated",
+      "campus",
+      "ddso",
+      "hazardous",
+      "materials",
+      "opwdd",
+      "parking",
+      "project",
+      "roadway",
+      "sunmount"
     ]
   ],
   "NYC DDC": [
@@ -1445,6 +1468,15 @@
       "park",
       "pedestrian",
       "safety"
+    ],
+    [
+      "advisory",
+      "audit",
+      "connection",
+      "internal",
+      "operations",
+      "risk",
+      "source"
     ]
   ],
   "NYC EDC": [
@@ -1870,6 +1902,24 @@
       "maintenance",
       "software",
       "subscription"
+    ],
+    [
+      "advisory",
+      "audit",
+      "connection",
+      "internal",
+      "operations",
+      "risk",
+      "source"
+    ],
+    [
+      "00042r",
+      "connection",
+      "contingent",
+      "information",
+      "staffing",
+      "technology",
+      "temporary"
     ]
   ],
   "NYCHA": [
@@ -2520,6 +2570,26 @@
       "ratification",
       "rules",
       "violation"
+    ],
+    [
+      "522189",
+      "breukelen",
+      "green",
+      "houses",
+      "infrastructure",
+      "sheepshead",
+      "smd",
+      "waste",
+      "yards"
+    ],
+    [
+      "made",
+      "materials",
+      "pipes",
+      "reducing",
+      "smpd",
+      "tee",
+      "usa"
     ]
   ]
 }

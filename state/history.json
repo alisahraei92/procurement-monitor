@@ -3064,5 +3064,92 @@
       "NYC Current Solicitations"
     ],
     "found_date": "2026-11-27"
+  },
+  {
+    "id": "20261124040",
+    "agency": "NYCHA",
+    "title": "SMD_A&CM_RFQ #522189 - Green Infrastructure and Waste Yards at Breukelen-Sheepshead Houses",
+    "date": "2026-12-03",
+    "url": "https://a856-cityrecord.nyc.gov/RequestDetail/20261124040",
+    "source": "NYC City Record Online",
+    "sources": [
+      "NYC City Record Online",
+      "NYC Current Solicitations"
+    ],
+    "found_date": "2026-12-03"
+  },
+  {
+    "id": "20261119035",
+    "agency": "NYCHA",
+    "title": "SMPD_Materials_Tee (Pipes & Reducing Made In the USA)",
+    "date": "2026-12-02",
+    "url": "https://a856-cityrecord.nyc.gov/RequestDetail/20261119035",
+    "source": "NYC City Record Online",
+    "sources": [
+      "NYC City Record Online",
+      "NYC Current Solicitations"
+    ],
+    "found_date": "2026-12-03"
+  },
+  {
+    "id": "20261124046",
+    "agency": "NYC SCA",
+    "title": "Operations Services in Connection with Internal Audit Co-Source and Risk Advisory",
+    "date": "2026-12-03",
+    "url": "https://a856-cityrecord.nyc.gov/RequestDetail/20261124046",
+    "source": "NYC City Record Online",
+    "sources": [
+      "NYC City Record Online",
+      "NYC Current Solicitations"
+    ],
+    "found_date": "2026-12-03"
+  },
+  {
+    "id": "20261125005",
+    "agency": "NYC SCA",
+    "title": "RFP 27-00042R - Information Technology Services in Connection with Contingent and Temporary Staffing",
+    "date": "2026-12-02",
+    "url": "https://a856-cityrecord.nyc.gov/RequestDetail/20261125005",
+    "source": "NYC City Record Online",
+    "sources": [
+      "NYC City Record Online",
+      "NYC Current Solicitations"
+    ],
+    "found_date": "2026-12-03"
+  },
+  {
+    "id": "20261124046",
+    "agency": "NYC DDC",
+    "title": "Operations Services in Connection with Internal Audit Co-Source and Risk Advisory",
+    "date": "2026-12-03",
+    "url": "https://a856-cityrecord.nyc.gov/RequestDetail/20261124046",
+    "source": "NYC City Record Online",
+    "sources": [
+      "NYC City Record Online",
+      "NYC Current Solicitations"
+    ],
+    "found_date": "2026-12-03"
+  },
+  {
+    "id": "390230",
+    "agency": "DASNY",
+    "title": "SUNY University at Albany Renovation of Montauk Hall & Asbestos Abatement",
+    "date": "12/02/2026",
+    "due": "01/05/2027 - 2:00 PM",
+    "status": "New",
+    "url": "https://www.dasny.org/opportunities/rfps-bids/2026/suny-university-albany-renovation-montauk-hall-asbestos-abatement",
+    "source": "DASNY RFPs & Bids",
+    "found_date": "2026-12-03"
+  },
+  {
+    "id": "386650",
+    "agency": "DASNY",
+    "title": "OPWDD Sunmount DDSO Campus Roadway and Parking Project with Associated Hazardous Materials Abatement",
+    "date": "12/02/2026",
+    "due": "01/07/2027 - 2:00 PM",
+    "status": "New",
+    "url": "https://www.dasny.org/opportunities/rfps-bids/2026/opwdd-sunmount-ddso-campus-roadway-and-parking-project-associated",
+    "source": "DASNY RFPs & Bids",
+    "found_date": "2026-12-03"
   }
 ]
