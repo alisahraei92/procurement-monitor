@@ -793,6 +793,16 @@
       "project",
       "upgrades",
       "vertical"
+    ],
+    [
+      "build",
+      "building",
+      "center",
+      "design",
+      "manhattan",
+      "omh",
+      "patient",
+      "psychiatric"
     ]
   ],
   "NYC DDC": [
@@ -1515,6 +1525,13 @@
       "operations",
       "risk",
       "source"
+    ],
+    [
+      "12th",
+      "accessibility",
+      "avenue",
+      "hwm12ave",
+      "improvements"
     ]
   ],
   "NYC EDC": [
@@ -1922,6 +1939,12 @@
       "pavilion",
       "replacement",
       "roof"
+    ],
+    [
+      "02201602",
+      "correction",
+      "jacobi",
+      "mdf"
     ]
   ],
   "NYC SCA": [
@@ -2646,6 +2669,18 @@
       "smpd",
       "tee",
       "usa"
+    ],
+    [
+      "diesel",
+      "emsd",
+      "generators",
+      "locations",
+      "maintenance",
+      "preventative",
+      "repairs",
+      "requirements",
+      "size",
+      "smd"
     ]
   ]
 }
