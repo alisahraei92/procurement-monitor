@@ -3257,5 +3257,39 @@
     "url": "https://www.dasny.org/opportunities/rfps-bids/2026/omh-manhattan-psychiatric-center-new-patient-services-building-design",
     "source": "DASNY RFPs & Bids",
     "found_date": "2026-12-10"
+  },
+  {
+    "id": "20261207009",
+    "agency": "NYC DDC",
+    "title": "PW77ELEV, SI for 120-55 Queens Blvd. Elevator Modernization",
+    "date": "2026-12-11",
+    "url": "https://a856-cityrecord.nyc.gov/RequestDetail/20261207009",
+    "source": "NYC City Record Online",
+    "sources": [
+      "NYC City Record Online"
+    ],
+    "found_date": "2026-12-12"
+  },
+  {
+    "id": "400028",
+    "agency": "DASNY",
+    "title": "CUNY LaGuardia Community College Center 3 Infrastructure Shafts",
+    "date": "12/11/2026",
+    "due": "01/13/2027 - 2:00 PM",
+    "status": "New",
+    "url": "https://www.dasny.org/opportunities/rfps-bids/2026/cuny-laguardia-community-college-center-3-infrastructure-shafts",
+    "source": "DASNY RFPs & Bids",
+    "found_date": "2026-12-12"
+  },
+  {
+    "id": "384680",
+    "agency": "DASNY",
+    "title": "CUNY College of Staten Island Boiler Burner Controls Upgrade and Associated HazMat Abatement",
+    "date": "12/11/2026",
+    "due": "01/26/2027 - 2:00 PM",
+    "status": "New",
+    "url": "https://www.dasny.org/opportunities/rfps-bids/2026/cuny-college-staten-island-boiler-burner-controls-upgrade-and",
+    "source": "DASNY RFPs & Bids",
+    "found_date": "2026-12-12"
   }
 ]

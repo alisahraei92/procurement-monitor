@@ -803,6 +803,28 @@
       "omh",
       "patient",
       "psychiatric"
+    ],
+    [
+      "center",
+      "college",
+      "community",
+      "cuny",
+      "infrastructure",
+      "laguardia",
+      "shafts"
+    ],
+    [
+      "abatement",
+      "associated",
+      "boiler",
+      "burner",
+      "college",
+      "controls",
+      "cuny",
+      "hazmat",
+      "island",
+      "staten",
+      "upgrade"
     ]
   ],
   "NYC DDC": [
@@ -1532,6 +1554,14 @@
       "avenue",
       "hwm12ave",
       "improvements"
+    ],
+    [
+      "120",
+      "blvd",
+      "elevator",
+      "modernization",
+      "pw77elev",
+      "queens"
     ]
   ],
   "NYC EDC": [
