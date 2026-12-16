@@ -825,6 +825,14 @@
       "island",
       "staten",
       "upgrade"
+    ],
+    [
+      "boiler",
+      "conversion",
+      "ddso",
+      "opwdd",
+      "propane",
+      "sunmount"
     ]
   ],
   "NYC DDC": [
@@ -1574,6 +1582,17 @@
       "related",
       "unit",
       "vehicle"
+    ],
+    [
+      "122",
+      "center",
+      "community",
+      "fac",
+      "facade",
+      "inspection",
+      "pv788",
+      "restoration",
+      "special"
     ]
   ],
   "NYC EDC": [
@@ -2740,6 +2759,24 @@
       "heating",
       "hvac",
       "ventilation"
+    ],
+    [
+      "call",
+      "plumbing",
+      "sanitization",
+      "sewer"
+    ],
+    [
+      "developments",
+      "electrical",
+      "equipment",
+      "maintenance",
+      "medium",
+      "repair",
+      "resources",
+      "technical",
+      "voltage",
+      "work"
     ]
   ]
 }

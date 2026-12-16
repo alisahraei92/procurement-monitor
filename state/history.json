@@ -3328,5 +3328,53 @@
       "NYC City Record Online"
     ],
     "found_date": "2026-12-16"
+  },
+  {
+    "id": "20261210006",
+    "agency": "NYCHA",
+    "title": "On call plumbing, sewer and sanitization services for NYCHA",
+    "date": "2026-12-16",
+    "url": "https://a856-cityrecord.nyc.gov/RequestDetail/20261210006",
+    "source": "NYC City Record Online",
+    "sources": [
+      "NYC City Record Online"
+    ],
+    "found_date": "2026-12-16"
+  },
+  {
+    "id": "20261209004",
+    "agency": "NYCHA",
+    "title": "Electrical Work: Medium Voltage Equipment Maintenance, Service and Repair (Technical Resources) at Various NYCHA Developments Citywide",
+    "date": "2026-12-16",
+    "url": "https://a856-cityrecord.nyc.gov/RequestDetail/20261209004",
+    "source": "NYC City Record Online",
+    "sources": [
+      "NYC City Record Online",
+      "NYC Current Solicitations"
+    ],
+    "found_date": "2026-12-16"
+  },
+  {
+    "id": "20261210007",
+    "agency": "NYC DDC",
+    "title": "PV788-FAC, Special Inspection Services for 122 Community Center, Facade Restoration",
+    "date": "2026-12-16",
+    "url": "https://a856-cityrecord.nyc.gov/RequestDetail/20261210007",
+    "source": "NYC City Record Online",
+    "sources": [
+      "NYC City Record Online"
+    ],
+    "found_date": "2026-12-16"
+  },
+  {
+    "id": "386270",
+    "agency": "DASNY",
+    "title": "OPWDD Sunmount DDSO Boiler Propane Conversion",
+    "date": "12/16/2026",
+    "due": "01/27/2027 - 2:00 PM",
+    "status": "New",
+    "url": "https://www.dasny.org/opportunities/rfps-bids/2026/opwdd-sunmount-ddso-boiler-propane-conversion",
+    "source": "DASNY RFPs & Bids",
+    "found_date": "2026-12-16"
   }
 ]
