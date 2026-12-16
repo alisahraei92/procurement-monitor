@@ -1562,6 +1562,18 @@
       "modernization",
       "pw77elev",
       "queens"
+    ],
+    [
+      "dispensing",
+      "equipment",
+      "hldnstar",
+      "medication",
+      "methadone",
+      "mobile",
+      "purchase",
+      "related",
+      "unit",
+      "vehicle"
     ]
   ],
   "NYC EDC": [
@@ -2028,6 +2040,17 @@
       "information",
       "staffing",
       "technology",
+      "temporary"
+    ],
+    [
+      "00028r",
+      "compliance",
+      "connection",
+      "contingent",
+      "environmental",
+      "erc",
+      "regulatory",
+      "staffing",
       "temporary"
     ]
   ],
@@ -2711,6 +2734,12 @@
       "requirements",
       "size",
       "smd"
+    ],
+    [
+      "conditioning",
+      "heating",
+      "hvac",
+      "ventilation"
     ]
   ]
 }

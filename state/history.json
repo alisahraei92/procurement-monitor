@@ -3291,5 +3291,42 @@
     "url": "https://www.dasny.org/opportunities/rfps-bids/2026/cuny-college-staten-island-boiler-burner-controls-upgrade-and",
     "source": "DASNY RFPs & Bids",
     "found_date": "2026-12-12"
+  },
+  {
+    "id": "20261208011",
+    "agency": "NYCHA",
+    "title": "Heating Ventilation and Conditioning (HVAC) Services",
+    "date": "2026-12-15",
+    "url": "https://a856-cityrecord.nyc.gov/RequestDetail/20261208011",
+    "source": "NYC City Record Online",
+    "sources": [
+      "NYC City Record Online"
+    ],
+    "found_date": "2026-12-16"
+  },
+  {
+    "id": "20261209005",
+    "agency": "NYC SCA",
+    "title": "27-00028R - Environmental Regulatory Compliance (ERC) Services in Connection with Contingent & Temporary Staffing",
+    "date": "2026-12-15",
+    "url": "https://a856-cityrecord.nyc.gov/RequestDetail/20261209005",
+    "source": "NYC City Record Online",
+    "sources": [
+      "NYC City Record Online",
+      "NYC Current Solicitations"
+    ],
+    "found_date": "2026-12-16"
+  },
+  {
+    "id": "20260729002",
+    "agency": "NYC DDC",
+    "title": "HLDNSTAR - Purchase of Mobile Medication Unit vehicle and related methadone dispensing equipment",
+    "date": "2026-12-15",
+    "url": "https://a856-cityrecord.nyc.gov/RequestDetail/20260729002",
+    "source": "NYC City Record Online",
+    "sources": [
+      "NYC City Record Online"
+    ],
+    "found_date": "2026-12-16"
   }
 ]
