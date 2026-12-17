@@ -1,45 +1,43 @@
-# Daily RFP Report — 2026-12-16
+# Daily RFP Report — 2026-12-17
 
-# New — posted in the last day (10)
+# New — posted in the last day (7)
 
-## NYCHA (3)
+## NYCHA (1)
 - [On call plumbing, sewer and sanitization services for NYCHA](https://a856-cityrecord.nyc.gov/RequestDetail/20261210006) (Posted: 2026-12-16)
-- [Electrical Work: Medium Voltage Equipment Maintenance, Service and Repair (Technical Resources) at Various NYCHA Developments Citywide](https://a856-cityrecord.nyc.gov/RequestDetail/20261209004) (Posted: 2026-12-16, seen on: NYC City Record Online + NYC Current Solicitations)
-- [Heating Ventilation and Conditioning (HVAC) Services](https://a856-cityrecord.nyc.gov/RequestDetail/20261208011) (Posted: 2026-12-15)
 
 ## NYC SCA (1)
 - [CONSTRUCTION MANAGEMENT SERVICES IN CONNECTION WITH CONTINGENT AND TEMPORARY STAFFING](https://a856-cityrecord.nyc.gov/RequestDetail/20261209029) (Posted: 2026-12-16, seen on: NYC City Record Online + NYC Current Solicitations)
 
-## NYC DDC (3)
-- [PV788-FAC, Special Inspection Services for 122 Community Center, Facade Restoration](https://a856-cityrecord.nyc.gov/RequestDetail/20261210007) (Posted: 2026-12-16)
+## NYC DDC (2)
 - [CO295EV, Special Inspections for Bronx Housing Courthouse](https://a856-cityrecord.nyc.gov/RequestDetail/20261209016) (Posted: 2026-12-16)
-- [HLDNSTAR - Purchase of Mobile Medication Unit vehicle and related methadone dispensing equipment](https://a856-cityrecord.nyc.gov/RequestDetail/20260729002) (Posted: 2026-12-15)
+- [PV788-FAC, Special Inspection Services for 122 Community Center, Facade Restoration](https://a856-cityrecord.nyc.gov/RequestDetail/20261210007) (Posted: 2026-12-16)
 
-## DASNY (3)
+## DASNY (2)
 - [OPWDD Sunmount DDSO Boiler Propane Conversion](https://www.dasny.org/opportunities/rfps-bids/2026/opwdd-sunmount-ddso-boiler-propane-conversion) (Posted: 12/16/2026, Due: 01/27/2027 - 2:00 PM)
 - [OMH Bronx Psychiatric Center BMS Upgrade](https://www.dasny.org/opportunities/rfps-bids/2026/omh-bronx-psychiatric-center-bms-upgrade) (Posted: 12/16/2026, Due: 01/27/2027 - 2:00 PM)
-- [SUNY Monroe Community College - Furnish and Deliver Newport Equipment](https://www.dasny.org/opportunities/rfps-bids/2026/suny-monroe-community-college-furnish-and-deliver-newport-equipment-0) (Posted: 12/15/2026, Due: 01/05/2027 - 2:30 PM)
 
-# Posted in the last week (6)
+## NYC H+H (1)
+- [Secondary Window Retrofit Demo](https://a856-cityrecord.nyc.gov/RequestDetail/20261211007) (Posted: 2026-12-17)
 
-## NYCHA (2)
+# Posted in the last week (7)
+
+## NYCHA (1)
 - [SMD_A&CM_RFQ #518120 - Elevator Rehabilitation at Marlboro Houses](https://a856-cityrecord.nyc.gov/RequestDetail/20261202024) (Posted: 2026-12-10, seen on: NYC City Record Online + NYC Current Solicitations)
-- [IDIQ General Plumbing Services at Various NYCHA Developments Citywide with Queens and Staten Island Borough Focus](https://a856-cityrecord.nyc.gov/RequestDetail/20261130009) (Posted: 2026-12-09, seen on: NYC City Record Online + NYC Current Solicitations)
 
-## NYC DDC (2)
+## NYC DDC (3)
+- [HLDNSTAR - Purchase of Mobile Medication Unit vehicle and related methadone dispensing equipment](https://a856-cityrecord.nyc.gov/RequestDetail/20260729002) (Posted: 2026-12-15)
 - [PW77ELEV, SI for 120-55 Queens Blvd. Elevator Modernization](https://a856-cityrecord.nyc.gov/RequestDetail/20261207009) (Posted: 2026-12-11)
 - [Construction Management-Build for LQCA19WSD  Woodside Library Branch Major Renovation](https://a856-cityrecord.nyc.gov/RequestDetail/20261204026) (Posted: 2026-12-11)
 
-## DASNY (2)
+## DASNY (3)
+- [SUNY Monroe Community College - Furnish and Deliver Newport Equipment](https://www.dasny.org/opportunities/rfps-bids/2026/suny-monroe-community-college-furnish-and-deliver-newport-equipment-0) (Posted: 12/15/2026, Due: 01/05/2027 - 2:30 PM)
 - [CUNY LaGuardia Community College Center 3 Infrastructure Shafts](https://www.dasny.org/opportunities/rfps-bids/2026/cuny-laguardia-community-college-center-3-infrastructure-shafts) (Posted: 12/11/2026, Due: 01/13/2027 - 2:00 PM)
 - [CUNY College of Staten Island Boiler Burner Controls Upgrade and Associated HazMat Abatement](https://www.dasny.org/opportunities/rfps-bids/2026/cuny-college-staten-island-boiler-burner-controls-upgrade-and) (Posted: 12/11/2026, Due: 01/26/2027 - 2:00 PM)
 
-# All currently open (66 across all agencies)
+# All currently open (63 across all agencies)
 
-## NYCHA (15 open)
+## NYCHA (13 open)
 - [On call plumbing, sewer and sanitization services for NYCHA](https://a856-cityrecord.nyc.gov/RequestDetail/20261210006) (Posted: 2026-12-16)
-- [Electrical Work: Medium Voltage Equipment Maintenance, Service and Repair (Technical Resources) at Various NYCHA Developments Citywide](https://a856-cityrecord.nyc.gov/RequestDetail/20261209004) (Posted: 2026-12-16, seen on: NYC City Record Online + NYC Current Solicitations)
-- [Heating Ventilation and Conditioning (HVAC) Services](https://a856-cityrecord.nyc.gov/RequestDetail/20261208011) (Posted: 2026-12-15)
 - [SMD_A&CM_RFQ #518120 - Elevator Rehabilitation at Marlboro Houses](https://a856-cityrecord.nyc.gov/RequestDetail/20261202024) (Posted: 2026-12-10, seen on: NYC City Record Online + NYC Current Solicitations)
 - [IDIQ General Plumbing Services at Various NYCHA Developments Citywide with Queens and Staten Island Borough Focus](https://a856-cityrecord.nyc.gov/RequestDetail/20261130009) (Posted: 2026-12-09, seen on: NYC City Record Online + NYC Current Solicitations)
 - [SMD_Services_Requirements Contract for Preventative Maintenance, and Service Repairs of Various Size Diesel Generators (EMSD) at Various NYCHA Locations Citywide](https://a856-cityrecord.nyc.gov/RequestDetail/20261125013) (Posted: 2026-12-08, seen on: NYC City Record Online + NYC Current Solicitations)
@@ -53,27 +51,25 @@
 - [Bid Extension: SMD-Requirement Contract Installation of VC Floor of Apartments-Development Name, Located Brooklyn Neighborhood (Bk06), Brooklyn](https://a856-cityrecord.nyc.gov/RequestDetail/20261013002) (Posted: 2026-10-16, seen on: NYC City Record Online + NYC Current Solicitations)
 - [Bid Extension: Bid Extension #4: SMD_PS_RFP 528414_ FERAL CAT TRAP, NEUTER & RELEASE SERVICES](https://a856-cityrecord.nyc.gov/RequestDetail/20261005018) (Posted: 2026-10-13, seen on: NYC City Record Online + NYC Current Solicitations)
 
-## NYC SCA (3 open)
+## NYC SCA (2 open)
 - [CONSTRUCTION MANAGEMENT SERVICES IN CONNECTION WITH CONTINGENT AND TEMPORARY STAFFING](https://a856-cityrecord.nyc.gov/RequestDetail/20261209029) (Posted: 2026-12-16, seen on: NYC City Record Online + NYC Current Solicitations)
 - [Operations Services in Connection with Internal Audit Co-Source and Risk Advisory](https://a856-cityrecord.nyc.gov/RequestDetail/20261124046) (Posted: 2026-12-03, seen on: NYC City Record Online + NYC Current Solicitations)
-- [RFP 27-00042R - Information Technology Services in Connection with Contingent and Temporary Staffing](https://a856-cityrecord.nyc.gov/RequestDetail/20261125005) (Posted: 2026-12-02, seen on: NYC City Record Online + NYC Current Solicitations)
 
-## NYC DDC (15 open)
-- [PV788-FAC, Special Inspection Services for 122 Community Center, Facade Restoration](https://a856-cityrecord.nyc.gov/RequestDetail/20261210007) (Posted: 2026-12-16)
+## NYC DDC (14 open)
 - [CO295EV, Special Inspections for Bronx Housing Courthouse](https://a856-cityrecord.nyc.gov/RequestDetail/20261209016) (Posted: 2026-12-16)
+- [PV788-FAC, Special Inspection Services for 122 Community Center, Facade Restoration](https://a856-cityrecord.nyc.gov/RequestDetail/20261210007) (Posted: 2026-12-16)
 - [HLDNSTAR - Purchase of Mobile Medication Unit vehicle and related methadone dispensing equipment](https://a856-cityrecord.nyc.gov/RequestDetail/20260729002) (Posted: 2026-12-15)
 - [PW77ELEV, SI for 120-55 Queens Blvd. Elevator Modernization](https://a856-cityrecord.nyc.gov/RequestDetail/20261207009) (Posted: 2026-12-11)
 - [Construction Management-Build for LQCA19WSD  Woodside Library Branch Major Renovation](https://a856-cityrecord.nyc.gov/RequestDetail/20261204026) (Posted: 2026-12-11)
 - [HWM12AVE, 12th Avenue Accessibility Improvements](https://a856-cityrecord.nyc.gov/RequestDetail/20261202011) (Posted: 2026-12-08)
 - [LL63/DDC/EXT](https://a856-cityrecord.nyc.gov/RequestDetail/20261202007) (Posted: 2026-12-08)
 - [Operations Services in Connection with Internal Audit Co-Source and Risk Advisory](https://a856-cityrecord.nyc.gov/RequestDetail/20261124046) (Posted: 2026-12-03, seen on: NYC City Record Online + NYC Current Solicitations)
-- [HWXPRATT - RECONSTRUCTION OF PRATT AVENUE RETAINING WALL, THE BRONX](https://a856-cityrecord.nyc.gov/RequestDetail/20261116019) (Posted: 2026-11-20, seen on: NYC City Record Online + NYC Current Solicitations)
 - [SE-885 - Trunk Sewer & Outfall at Bergen Basin for the 150th Street Trunk Sewer which shares an Outfall with the Guy R Brewer Trunk sewer](https://a856-cityrecord.nyc.gov/RequestDetail/20260729023) (Posted: 2026-08-05, seen on: NYC City Record Online + NYC Current Solicitations)
-- [MWBE General Construction - Small Projects](https://a856-cityrecord.nyc.gov/RequestDetail/20260420031) (Posted: 2026-04-27, seen on: NYC City Record Online + NYC Current Solicitations)
 - [Emergency Water Main Work](https://a856-cityrecord.nyc.gov/RequestDetail/20260420040) (Posted: 2026-04-27, seen on: NYC City Record Online + NYC Current Solicitations)
+- [MWBE General Construction - Small Projects](https://a856-cityrecord.nyc.gov/RequestDetail/20260420031) (Posted: 2026-04-27, seen on: NYC City Record Online + NYC Current Solicitations)
+- [Installation of Styrene-Butadiene-Styrene (SBS) Modified Bitumen Roofing System](https://a856-cityrecord.nyc.gov/RequestDetail/20260420038) (Posted: 2026-04-27, seen on: NYC City Record Online + NYC Current Solicitations)
 - [Reconstruction and Restoration of Landmarked and Landmark-Quality Buildings](https://a856-cityrecord.nyc.gov/RequestDetail/20260420035) (Posted: 2026-04-27, seen on: NYC City Record Online + NYC Current Solicitations)
 - [INSTALLATION OF COLD FLUID APPLIED REINFORCED MEMBRANE ROOFING SYSTEM](https://a856-cityrecord.nyc.gov/RequestDetail/20260420036) (Posted: 2026-04-27, seen on: NYC City Record Online + NYC Current Solicitations)
-- [Installation of Styrene-Butadiene-Styrene (SBS) Modified Bitumen Roofing System](https://a856-cityrecord.nyc.gov/RequestDetail/20260420038) (Posted: 2026-04-27, seen on: NYC City Record Online + NYC Current Solicitations)
 
 ## BPCA (0 open)
 _None found._
@@ -100,36 +96,37 @@ _None found._
 - [CUNY Bernard M. Baruch College 17 Lexington Ave Field Bldg. CM Services](https://www.dasny.org/opportunities/rfps-bids/2026/cuny-bernard-m-baruch-college-17-lexington-ave-field-bldg-cm-services) (Posted: 11/24/2026, Due: 12/28/2026 - 3:00 PM)
 - [OMH Queens Children’s Psychiatric Center Building 56 Roll-Down Door](https://www.dasny.org/opportunities/rfps-bids/2026/omh-queens-childrens-psychiatric-center-building-56-roll-down-door) (Posted: 11/23/2026, Due: 01/05/2027 - 2:00 PM)
 - [OPWDD Broome DDSO Waverly IRA Deck Replacement and Site Improvements and Asbestos and Hazardous Materials Abatement](https://www.dasny.org/opportunities/rfps-bids/2026/opwdd-broome-ddso-waverly-ira-deck-replacement-and-site-improvements) (Posted: 11/20/2026, Due: 01/06/2027 - 2:00 PM)
-- [CUNY Medgar Evers College Bedford Avenue Building 3-Season Pavilion (Minority and Women-Owned Business Concerns Only) (Set Aside)](https://www.dasny.org/opportunities/rfps-bids/2026/cuny-medgar-evers-college-bedford-avenue-building-3-season-pavilion) (Posted: 11/18/2026, Due: 01/06/2027 - 2:00 PM)
 - [CUNY Hostos Community College East Academic Complex Parking Lot Retaining Wall and Hazardous Abatement (Minority and Women-Owned Business Concerns Only) (Set Aside)](https://www.dasny.org/opportunities/rfps-bids/2026/cuny-hostos-community-college-east-academic-complex-parking-lot) (Posted: 11/18/2026, Due: 01/06/2027 - 2:00 PM)
+- [CUNY Medgar Evers College Bedford Avenue Building 3-Season Pavilion (Minority and Women-Owned Business Concerns Only) (Set Aside)](https://www.dasny.org/opportunities/rfps-bids/2026/cuny-medgar-evers-college-bedford-avenue-building-3-season-pavilion) (Posted: 11/18/2026, Due: 01/06/2027 - 2:00 PM)
 - [CUNY College of Staten Island Buildings 1L, 1R, 6S, 2A LED Upgrade](https://www.dasny.org/opportunities/rfps-bids/2026/cuny-college-staten-island-buildings-1l-1r-6s-2a-led-upgrade) (Posted: 11/09/2026, Due: 12/22/2026 - 2:00 PM)
 - [OMH St. Lawrence Psychiatric Center – St. Lawrence Children’s & Youth Facility Safety Office, Card Access, and CCTV /VMS Systems](https://www.dasny.org/opportunities/rfps-bids/2026/omh-st-lawrence-psychiatric-center-st-lawrence-childrens-youth) (Posted: 11/06/2026, Due: 12/22/2026 - 2:00 PM)
 - [REBID - York College - Furnish and Provide Training Services of Mobile Light Tower](https://www.dasny.org/opportunities/rfps-bids/2026/rebid-york-college-furnish-and-provide-training-services-mobile-light) (Posted: 10/16/2026, Due: 12/22/2026 - 2:30 PM)
 
-## NYC H+H (9 open)
+## NYC H+H (10 open)
+- [Secondary Window Retrofit Demo](https://a856-cityrecord.nyc.gov/RequestDetail/20261211007) (Posted: 2026-12-17)
 - [Correction: 02201602_Jacobi_MDF](https://a856-cityrecord.nyc.gov/RequestDetail/20261125008) (Posted: 2026-12-02, seen on: NYC City Record Online + NYC Current Solicitations)
 - [7TH FLOOR ROOF REPLACEMENT HARLEM HOSPITAL - MLK Pavilion, New York, NY](https://a856-cityrecord.nyc.gov/RequestDetail/20261119004) (Posted: 2026-11-27, seen on: NYC City Record Online + NYC Current Solicitations)
 - [Correction: Jacobi Building 1 Roof 2](https://a856-cityrecord.nyc.gov/RequestDetail/20261106020) (Posted: 2026-11-13, seen on: NYC City Record Online + NYC Current Solicitations)
 - [Correction: Jacobi Patient Account Decanting](https://a856-cityrecord.nyc.gov/RequestDetail/20261106018) (Posted: 2026-11-13, seen on: NYC City Record Online + NYC Current Solicitations)
-- [Correction: Metropolitan - Nuclear Camera Suite Renovation GC Work and MISC MEP Trades](https://a856-cityrecord.nyc.gov/RequestDetail/20261102020) (Posted: 2026-11-06, seen on: NYC City Record Online + NYC Current Solicitations)
+- [Bid Extension: Metropolitan - Nuclear Camera Suite Renovation GC Work and MISC MEP Trades](https://a856-cityrecord.nyc.gov/RequestDetail/20261102020) (Posted: 2026-11-06, seen on: NYC City Record Online + NYC Current Solicitations)
 - [SBH-02201602-Power and Cooling Upgrade](https://a856-cityrecord.nyc.gov/RequestDetail/20261023001) (Posted: 2026-10-30, seen on: NYC City Record Online + NYC Current Solicitations)
 - [Bid Extension: 22202201- NYC H+H - Gotham/ East New York - ADA Restroom, Office Storage and Lounge Renovation](https://a856-cityrecord.nyc.gov/RequestDetail/20261013013) (Posted: 2026-10-21, seen on: NYC City Record Online + NYC Current Solicitations)
 - [Correction: 24202204: NCB OTxHU Main Construction](https://a856-cityrecord.nyc.gov/RequestDetail/20261001018) (Posted: 2026-10-02, seen on: NYC City Record Online + NYC Current Solicitations)
 - [Correction: Addendum #1 &  NYC H+H/Queens - Dialysis Space Construction](https://a856-cityrecord.nyc.gov/RequestDetail/20260917021) (Posted: 2026-09-24, seen on: NYC City Record Online + NYC Current Solicitations)
 
 ## Diagnostics (for debugging — safe to ignore)
-- City Record [NYCHA]: 7000 rows fetched, 1113 matched agency, 783 matched solicitation keywords, 17 passed date filter, 17 after id-dedup
-- Current Solicitations [NYCHA]: 5000 rows fetched, 809 matched agency, 15 currently open/recent
+- City Record [NYCHA]: 6000 rows fetched, 909 matched agency, 584 matched solicitation keywords, 14 passed date filter, 14 after id-dedup
+- Current Solicitations [NYCHA]: 5000 rows fetched, 808 matched agency, 13 currently open/recent
 - PASSPort [NYCHA]: 0 table rows rendered, 0 matched agency
-- City Record [NYC SCA]: 7000 rows fetched, 1375 matched agency, 1278 matched solicitation keywords, 5 passed date filter, 5 after id-dedup
-- Current Solicitations [NYC SCA]: 5000 rows fetched, 321 matched agency, 4 currently open/recent
+- City Record [NYC SCA]: 7000 rows fetched, 1368 matched agency, 1257 matched solicitation keywords, 4 passed date filter, 4 after id-dedup
+- Current Solicitations [NYC SCA]: 5000 rows fetched, 321 matched agency, 3 currently open/recent
 - PASSPort [NYC SCA]: 0 table rows rendered, 0 matched agency
-- City Record [NYC DDC]: 7000 rows fetched, 1770 matched agency, 698 matched solicitation keywords, 18 passed date filter, 18 after id-dedup
-- Current Solicitations [NYC DDC]: 5000 rows fetched, 404 matched agency, 29 currently open/recent
+- City Record [NYC DDC]: 7000 rows fetched, 1769 matched agency, 699 matched solicitation keywords, 17 passed date filter, 17 after id-dedup
+- Current Solicitations [NYC DDC]: 5000 rows fetched, 404 matched agency, 28 currently open/recent
 - PASSPort [NYC DDC]: 0 table rows rendered, 0 matched agency
-- City Record [NYC EDC]: 5239 rows fetched, 248 matched agency, 83 matched solicitation keywords, 1 passed date filter, 1 after id-dedup
+- City Record [NYC EDC]: 5239 rows fetched, 249 matched agency, 84 matched solicitation keywords, 1 passed date filter, 1 after id-dedup
 - Current Solicitations [NYC EDC]: 5000 rows fetched, 207 matched agency, 1 currently open/recent
 - PASSPort [NYC EDC]: 0 table rows rendered, 0 matched agency
-- City Record [NYC H+H]: 7595 rows fetched, 663 matched agency, 639 matched solicitation keywords, 10 passed date filter, 10 after id-dedup
-- Current Solicitations [NYC H+H]: 5000 rows fetched, 164 matched agency, 10 currently open/recent
+- City Record [NYC H+H]: 7000 rows fetched, 178 matched agency, 167 matched solicitation keywords, 12 passed date filter, 12 after id-dedup
+- Current Solicitations [NYC H+H]: 5000 rows fetched, 164 matched agency, 11 currently open/recent
 - PASSPort [NYC H+H]: 0 table rows rendered, 0 matched agency
