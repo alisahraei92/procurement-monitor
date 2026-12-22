@@ -833,6 +833,13 @@
       "opwdd",
       "propane",
       "sunmount"
+    ],
+    [
+      "cuny",
+      "flypack",
+      "mobile",
+      "solutions",
+      "studio"
     ]
   ],
   "NYC DDC": [
@@ -2084,6 +2091,12 @@
       "regulatory",
       "staffing",
       "temporary"
+    ],
+    [
+      "connection",
+      "emergency",
+      "mgmt",
+      "program"
     ]
   ],
   "NYCHA": [
@@ -2803,6 +2816,12 @@
       "glazier",
       "related",
       "window"
+    ],
+    [
+      "528413",
+      "brokerage",
+      "insurance",
+      "smd"
     ]
   ]
 }

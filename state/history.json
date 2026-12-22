@@ -3414,5 +3414,42 @@
       "NYC Current Solicitations"
     ],
     "found_date": "2026-12-21"
+  },
+  {
+    "id": "20261215017",
+    "agency": "NYCHA",
+    "title": "SMD_PS_RFP_528413 Insurance Brokerage Services",
+    "date": "2026-12-22",
+    "url": "https://a856-cityrecord.nyc.gov/RequestDetail/20261215017",
+    "source": "NYC City Record Online",
+    "sources": [
+      "NYC City Record Online",
+      "NYC Current Solicitations"
+    ],
+    "found_date": "2026-12-22"
+  },
+  {
+    "id": "20261215026",
+    "agency": "NYC SCA",
+    "title": "CM Services in Connection with MGMT of Emergency Program",
+    "date": "2026-12-22",
+    "url": "https://a856-cityrecord.nyc.gov/RequestDetail/20261215026",
+    "source": "NYC City Record Online",
+    "sources": [
+      "NYC City Record Online",
+      "NYC Current Solicitations"
+    ],
+    "found_date": "2026-12-22"
+  },
+  {
+    "id": "3823509999",
+    "agency": "DASNY",
+    "title": "CUNY TV - Mobile Studio Flypack Solutions",
+    "date": "12/22/2026",
+    "due": "02/03/2027 - 2:30 PM",
+    "status": "New",
+    "url": "https://www.dasny.org/opportunities/rfps-bids/2026/cuny-tv-mobile-studio-flypack-solutions",
+    "source": "DASNY RFPs & Bids",
+    "found_date": "2026-12-22"
   }
 ]
