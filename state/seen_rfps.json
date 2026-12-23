@@ -840,6 +840,14 @@
       "mobile",
       "solutions",
       "studio"
+    ],
+    [
+      "campuswide",
+      "college",
+      "cuny",
+      "generator",
+      "queens",
+      "upgrades"
     ]
   ],
   "NYC DDC": [
@@ -1613,6 +1621,14 @@
       "over",
       "rehabilitations",
       "subway"
+    ],
+    [
+      "bronx",
+      "existing",
+      "project",
+      "reconstruction",
+      "seh27",
+      "sewers"
     ]
   ],
   "NYC EDC": [
@@ -2026,6 +2042,10 @@
       "correction",
       "jacobi",
       "mdf"
+    ],
+    [
+      "elevator",
+      "maintenance"
     ]
   ],
   "NYC SCA": [
