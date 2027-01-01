@@ -1,6 +1,6 @@
-# Daily RFP Report — 2026-12-31
+# Daily RFP Report — 2027-01-01
 
-# New — posted in the last day (3)
+# New — posted in the last day (2)
 
 ## NYC DDC (1)
 - [Stabilization & Restoration of Lightship Ambrose](https://a856-cityrecord.nyc.gov/RequestDetail/20261224009) (Posted: 2026-12-31)
@@ -8,18 +8,17 @@
 ## NYC EDC (1)
 - [Industrial Business Solutions in Staten Island](https://a856-cityrecord.nyc.gov/RequestDetail/20261224010) (Posted: 2026-12-31)
 
-## DASNY (1)
-- [DOH NYS Veterans Home at St. Albans HVAC Renovation Phase 3A: Chiller Replacement (EOI)](https://www.dasny.org/opportunities/rfps-bids/2026/doh-nys-veterans-home-st-albans-hvac-renovation-phase-3a-chiller) (Posted: 12/30/2026, Due: 01/28/2027 - 2:00 PM)
-
 # Posted in the last week (4)
 
 ## NYC SCA (1)
 - [27-00050R - ERC IEH Services in Connection with Hazardous Material Environmental Consulting](https://a856-cityrecord.nyc.gov/RequestDetail/20261217008) (Posted: 2026-12-28)
 
-## NYC DDC (3)
+## NYC DDC (2)
 - [JCCVEHHD2 - One passenger vehicle for the Jewish Community Council of Greater Coney Island, Inc, to be located at 3314 Surf Avenue, Brooklyn, NY 11224](https://a856-cityrecord.nyc.gov/RequestDetail/20261210033) (Posted: 2026-12-28)
 - [SEK2397SD, Myrtle Ave Corridor CPSD Study -Small Purchase](https://a856-cityrecord.nyc.gov/RequestDetail/20261217020) (Posted: 2026-12-28)
-- [CO296RF-Queens Criminal Courthouse Facade and Roof Restoration - SI](https://a856-cityrecord.nyc.gov/RequestDetail/20261217023) (Posted: 2026-12-24)
+
+## DASNY (1)
+- [DOH NYS Veterans Home at St. Albans HVAC Renovation Phase 3A: Chiller Replacement (EOI)](https://www.dasny.org/opportunities/rfps-bids/2026/doh-nys-veterans-home-st-albans-hvac-renovation-phase-3a-chiller) (Posted: 12/30/2026, Due: 01/28/2027 - 2:00 PM)
 
 # All currently open (60 across all agencies)
 
@@ -50,10 +49,10 @@
 - [TD/CSS for the Rehabilitations of Crooke Avenue over BMT Subway, Brighton; Caton Avenue over BMT Subway, Brighton and Church Avenue over BMT Bridges](https://a856-cityrecord.nyc.gov/RequestDetail/20261215023) (Posted: 2026-12-21, seen on: NYC City Record Online + NYC Current Solicitations)
 - [Operations Services in Connection with Internal Audit Co-Source and Risk Advisory](https://a856-cityrecord.nyc.gov/RequestDetail/20261124046) (Posted: 2026-12-03, seen on: NYC City Record Online + NYC Current Solicitations)
 - [SE-885 - Trunk Sewer & Outfall at Bergen Basin for the 150th Street Trunk Sewer which shares an Outfall with the Guy R Brewer Trunk sewer](https://a0333-passportpublic.nyc.gov/rfx.html) (Posted: 2026-08-05, Due: 2030-07-31)
+- [Emergency Water Main Work](https://a856-cityrecord.nyc.gov/RequestDetail/20260420040) (Posted: 2026-04-27, seen on: NYC City Record Online + NYC Current Solicitations)
 - [MWBE General Construction - Small Projects](https://a856-cityrecord.nyc.gov/RequestDetail/20260420031) (Posted: 2026-04-27, seen on: NYC City Record Online + NYC Current Solicitations)
-- [Emergency Sewer Work](https://a856-cityrecord.nyc.gov/RequestDetail/20260420042) (Posted: 2026-04-27, seen on: NYC City Record Online + NYC Current Solicitations)
-- [Installation of Styrene-Butadiene-Styrene (SBS) Modified Bitumen Roofing System](https://a856-cityrecord.nyc.gov/RequestDetail/20260420038) (Posted: 2026-04-27, seen on: NYC City Record Online + NYC Current Solicitations)
 - [Reconstruction and Restoration of Landmarked and Landmark-Quality Buildings](https://a856-cityrecord.nyc.gov/RequestDetail/20260420035) (Posted: 2026-04-27, seen on: NYC City Record Online + NYC Current Solicitations)
+- [Installation of Styrene-Butadiene-Styrene (SBS) Modified Bitumen Roofing System](https://a856-cityrecord.nyc.gov/RequestDetail/20260420038) (Posted: 2026-04-27, seen on: NYC City Record Online + NYC Current Solicitations)
 - [INSTALLATION OF COLD FLUID APPLIED REINFORCED MEMBRANE ROOFING SYSTEM](https://a856-cityrecord.nyc.gov/RequestDetail/20260420036) (Posted: 2026-04-27, seen on: NYC City Record Online + NYC Current Solicitations)
 
 ## BPCA (0 open)
@@ -99,18 +98,18 @@ _None found._
 - [Correction: Addendum #1 &  NYC H+H/Queens - Dialysis Space Construction](https://a856-cityrecord.nyc.gov/RequestDetail/20260917021) (Posted: 2026-09-24, seen on: NYC City Record Online + NYC Current Solicitations)
 
 ## Diagnostics (for debugging — safe to ignore)
-- City Record [NYCHA]: 7000 rows fetched, 1412 matched agency, 1167 matched solicitation keywords, 12 passed date filter, 12 after id-dedup
+- City Record [NYCHA]: 7000 rows fetched, 1781 matched agency, 1396 matched solicitation keywords, 12 passed date filter, 12 after id-dedup
 - Current Solicitations [NYCHA]: 5000 rows fetched, 806 matched agency, 12 currently open/recent
 - PASSPort [NYCHA]: 0 table rows rendered, 0 matched agency
-- City Record [NYC SCA]: 7000 rows fetched, 1330 matched agency, 1235 matched solicitation keywords, 4 passed date filter, 4 after id-dedup
+- City Record [NYC SCA]: 7000 rows fetched, 1328 matched agency, 1234 matched solicitation keywords, 4 passed date filter, 4 after id-dedup
 - Current Solicitations [NYC SCA]: 5000 rows fetched, 322 matched agency, 2 currently open/recent
 - PASSPort [NYC SCA]: 0 table rows rendered, 0 matched agency
-- City Record [NYC DDC]: 7000 rows fetched, 1798 matched agency, 927 matched solicitation keywords, 16 passed date filter, 16 after id-dedup
-- Current Solicitations [NYC DDC]: 5000 rows fetched, 400 matched agency, 29 currently open/recent
+- City Record [NYC DDC]: 7000 rows fetched, 1795 matched agency, 926 matched solicitation keywords, 16 passed date filter, 16 after id-dedup
+- Current Solicitations [NYC DDC]: 5000 rows fetched, 401 matched agency, 29 currently open/recent
 - PASSPort [NYC DDC]: 0 table rows rendered, 0 matched agency
-- City Record [NYC EDC]: 7239 rows fetched, 1466 matched agency, 893 matched solicitation keywords, 2 passed date filter, 2 after id-dedup
+- City Record [NYC EDC]: 7239 rows fetched, 1504 matched agency, 948 matched solicitation keywords, 2 passed date filter, 2 after id-dedup
 - Current Solicitations [NYC EDC]: 5000 rows fetched, 206 matched agency, 1 currently open/recent
 - PASSPort [NYC EDC]: 0 table rows rendered, 0 matched agency
-- City Record [NYC H+H]: 7596 rows fetched, 647 matched agency, 623 matched solicitation keywords, 10 passed date filter, 10 after id-dedup
+- City Record [NYC H+H]: 7596 rows fetched, 624 matched agency, 599 matched solicitation keywords, 10 passed date filter, 10 after id-dedup
 - Current Solicitations [NYC H+H]: 5000 rows fetched, 164 matched agency, 10 currently open/recent
 - PASSPort [NYC H+H]: 0 table rows rendered, 0 matched agency
